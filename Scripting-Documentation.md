@@ -10,11 +10,11 @@
 case "$#" in
 
 0)
-`
+```
 
     * The other script we have is more straight forward but less applicable towards collaborating with other users and their repositories, but it functions and looks like this:
 
-`
+``` 
 #!/bin/bash
 
 echo "please enter your username"
