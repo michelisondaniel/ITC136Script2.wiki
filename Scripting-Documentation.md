@@ -11,5 +11,26 @@ case "$#" in
 
 0)
 ```
+
+    * The other script we have is more straight forward but less applicable towards collaborating with other users and their repositories, but it functions and looks like this:
+```
+#!/bin/bash
+
+echo "please enter your username"
+read  username
+
+echo "please enter your email"
+read email
+
+echo "please enter your repo name"
+read repo
+
+$(git config --global user.name "$username")
+
+$(git config --global user.email "$email")
+
+$(git clone https://github.com/$username/$repo.git)
+```
+
 * Once we have set the username to a variable and the repository name to a variable we can script them into their corresponding homes `https://github.com/$username/$repository.git`
 * Setting the `git config --global user.name <yourusername>` & `git config --global user.email <youremail>` command requires a github user email and a password. 
