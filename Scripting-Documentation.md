@@ -33,4 +33,4 @@ $(git clone https://github.com/$username/$repo.git)
 
 * We are combining the functionality of Joe's script with the usability of Ron's which gives us a final product that looks like this:
 
-```
+Success! [The Working Version of our Git Script](https://github.com/michelisondaniel/ITC136Script2/blob/master/gitsetup)
