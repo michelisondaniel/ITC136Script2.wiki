@@ -31,6 +31,6 @@ $(git clone https://github.com/$username/$repo.git)
 * Once we have set the username to a variable and the repository name to a variable we can script them into their corresponding homes `https://github.com/$username/$repository.git`
 * Setting the `git config --global user.name <yourusername>` & `git config --global user.email <youremail>` command requires a github user email and a password. 
 
-* We are combining the functionality of Joe's script with the usability of Ron's which gives us a final product that looks like this:
+* We are combining the functionality of Joe's script with the usability of Ron's which gives us a final product that looks like this: [The Working Version of our Git Script](https://github.com/michelisondaniel/ITC136Script2/blob/master/gitsetup)
 
-Success! [The Working Version of our Git Script](https://github.com/michelisondaniel/ITC136Script2/blob/master/gitsetup)
+Success! Repository has been cloned in and settings have been applied to the local system for the current user.
