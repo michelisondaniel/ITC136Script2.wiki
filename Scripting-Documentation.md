@@ -1,21 +1,13 @@
 #Scripting a Git Setup for the Command Line
 
+[This website was used during the creation of this script.](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html)
+
 * The first portion of the scripting is understanding the syntax of our script. 
 * A github repository tag always comes in a similar syntax fashion `https://github.com/<username>/<repositoryname>.git` knowing this information allows for us to prompt the user for the two variables we need to establish our clone script, the `username` variable and the `repositoryname` variable.
 
 * We have two scripts happening:
     * One of which is works on a `case` based function. This allows for us to look at different situations regarding what information the system already has about the current git user. They may have already configured their `git config -global` settings, hence we have a case where this is known and it will just prompt for the repository name.
-
-```
-case "$#" in
-
-0)
-
-```
-
-* Once we have set the username to a variable and the repository name to a variable we can script them into their corresponding homes `https://github.com/$username/$repository.git`
-* Setting the `git config --global user.name <yourusername>` & `git config --global user.email <youremail>` command requires a github user email and a password. 
-* The other script we have is more straight forward but less applicable towards collaborating with other users and their repositories, but it functions and looks like this:
+    * The other script we have is more straight forward but less applicable towards collaborating with other users and their repositories, but it functions and looks like this:
 
 ``` 
 #!/bin/bash
@@ -36,4 +28,9 @@ $(git config --global user.email "$email")
 $(git clone https://github.com/$username/$repo.git)
 
 ```
+* Once we have set the username to a variable and the repository name to a variable we can script them into their corresponding homes `https://github.com/$username/$repository.git`
+* Setting the `git config --global user.name <yourusername>` & `git config --global user.email <youremail>` command requires a github user email and a password. 
 
+* We are combining the functionality of Joe's script with the usability of Ron's which gives us a final product that looks like this:
+
+```
