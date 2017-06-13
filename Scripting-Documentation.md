@@ -1,4 +1,4 @@
-#Scripting a Git Setup for the Command Line
+## Scripting a Git Setup for the Command Line
 
 [This website was used during the creation of these scripts.](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html)
 
