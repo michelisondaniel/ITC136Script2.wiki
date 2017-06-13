@@ -7,7 +7,7 @@
 
 * We have two scripts happening:
     * One of which is works on a `case` based function. This allows for us to look at different situations regarding what information the system already has about the current git user. They may have already configured their `git config -global` settings, hence we have a case where this is known and it will just prompt for the repository name.
-    * The other script we have is more straight forward but less applicable towards collaborating with other users and their repositories, but it functions and looks like this:
+    * The other script we have is more straight forward but less applicable towards collaborating with other users and their repositories, but it functions and looks like this: (In order to clone into another users repository you would simply need to enter their username instead of yours.)
 
 ``` 
 #!/bin/bash
