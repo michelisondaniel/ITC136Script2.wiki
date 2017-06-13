@@ -10,6 +10,7 @@
 case "$#" in
 
 0)
+
 ```
 
     * The other script we have is more straight forward but less applicable towards collaborating with other users and their repositories, but it functions and looks like this:
@@ -31,6 +32,7 @@ $(git config --global user.name "$username")
 $(git config --global user.email "$email")
 
 $(git clone https://github.com/$username/$repo.git)
+
 ```
 
 * Once we have set the username to a variable and the repository name to a variable we can script them into their corresponding homes `https://github.com/$username/$repository.git`
