@@ -1,6 +1,6 @@
 #Scripting a Git Setup for the Command Line
 
-[This website was used during the creation of this script.](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html)
+[This website was used during the creation of these scripts.](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html)
 
 * The first portion of the scripting is understanding the syntax of our script. 
 * A github repository tag always comes in a similar syntax fashion `https://github.com/<username>/<repositoryname>.git` knowing this information allows for us to prompt the user for the two variables we need to establish our clone script, the `username` variable and the `repositoryname` variable.
